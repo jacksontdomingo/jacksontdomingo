@@ -1,0 +1,10 @@
+[
+  {"name": "Google Ads Creative", "issuer": "Google", "issued": "2026-12", "expires": "2027-12"},
+  {"name": "AI-Powered Performance Ads", "issuer": "Google", "issued": "2026-12", "expires": "2027-12"},
+  {"name": "Google Ads Video", "issuer": "Google", "issued": "2026-12", "expires": "2027-12"},
+  {"name": "AI-Powered Shopping Ads", "issuer": "Google", "issued": "2026-11", "expires": "2027-11"},
+  {"name": "Google Ads Display", "issuer": "Google", "issued": "2026-09", "expires": "2027-09"},
+  {"name": "Google Ads Measurement", "issuer": "Google", "issued": "2026-09", "expires": "2027-09"},
+  {"name": "Google Ads Search", "issuer": "Google", "issued": "2026-09", "expires": "2027-09"},
+  {"name": "Office Specialist: Excel Associate", "issuer": "Microsoft", "issued": "2025-07", "expires": null}
+]
