@@ -1,0 +1,28 @@
+[
+  {
+    "area": "Web development",
+    "tools": [
+      "JavaScript",
+      "React",
+      "three.js",
+      "HTML",
+      "CSS"
+    ]
+  },
+  {
+    "area": "Analytics",
+    "tools": [
+      "Power BI",
+      "Excel",
+      "R",
+      "Google Analytics"
+    ]
+  },
+  {
+    "area": "Marketing",
+    "tools": [
+      "Google Ads",
+      "SEO"
+    ]
+  }
+]
