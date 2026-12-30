@@ -22,9 +22,7 @@ jobs:
         run: python3 city/city.py "$GITHUB_REPOSITORY_OWNER" assets/contributions.svg
       - name: Draw the charts
         continue-on-error: true # keep the old charts if a project cannot be read
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: python3 city/charts.py "$GITHUB_REPOSITORY_OWNER" assets
+        run: python3 city/charts.py assets
       - name: Save what changed
         run: |
           git config user.name "github-actions[bot]"
